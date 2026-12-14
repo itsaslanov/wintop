@@ -3,7 +3,7 @@
 A btop-style live system monitor for Windows, in a green terminal theme.
 See your CPU, every core, RAM, NVIDIA GPU, disks, network and your heaviest apps in one screen while you work.
 
-![PC Monitor screenshot](screenshot.png)
+[![wintop: live PC monitor in the terminal](screenshot.png)](screenshot.png)
 
 ## Features
 
