@@ -1,4 +1,4 @@
-# PC Monitor
+# wintop
 
 A btop-style live system monitor for Windows, in a green terminal theme.
 See your CPU, every core, RAM, NVIDIA GPU, disks, network and your heaviest apps in one screen while you work.
@@ -24,8 +24,8 @@ See your CPU, every core, RAM, NVIDIA GPU, disks, network and your heaviest apps
 ## Install
 
 ```
-git clone https://github.com/itsaslanov/pc-monitor.git
-cd pc-monitor
+git clone https://github.com/itsaslanov/wintop.git
+cd wintop
 pip install -r requirements.txt
 ```
 
